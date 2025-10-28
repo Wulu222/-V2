@@ -1,0 +1,71 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			//充电桩详情页
+			"path": "pages/charging-station/index",
+			"style": {
+				"navigationBarTitleText": "充电站详情",
+				"app-plus": 
+				{
+					"titleNView": 
+					{
+						"buttons":
+						[
+							{
+								"text":"提交",
+								"type":"none",
+								"color":"#007AFF",
+								"background":"#000000",
+								"fontSize":"16px",
+								"float":"left"
+							},
+							{
+								"text":"保存",
+								"type":"none",
+								"color":"#007AFF",
+								"background":"#000000",
+								"fontSize":"16px"
+							}
+						]
+					}
+				}
+			}
+		},
+		{
+			//充电枪使用状态页
+			"path": "pages/charging-guns/index", 
+			"style": {
+				"navigationBarTitleText": "充电枪使用状态"
+			}
+		},
+		{
+			//充电订单页
+			"path": "pages/charging-orders/index",
+			"style": {
+				"navigationBarTitleText": "充电订单"
+			}
+		},
+		{
+			//充电实时状态页
+			"path": "pages/charging-status/index",
+			"style": {
+				"navigationBarTitleText": "实时状态"
+			}
+		},
+		{
+			"path" : "pages/charging-station/my-first-uni/my-first-uni",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		}
+		
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#4cd964"
+	},
+	"uniIdRouter": {}
+}
